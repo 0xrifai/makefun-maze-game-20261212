@@ -1,0 +1,49 @@
+/* The page around the canvas: deep ink, centred parchment-lit game. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 38%, #17303c 0%, #0d1b26 58%, #071017 100%);
+  color: #e8d9b0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#game-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0;
+}
+
+#labyrinth-canvas {
+  width: min(1280px, 100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 2px solid #b7a67e;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 90px rgba(255, 201, 77, 0.08);
+  background: #0d1b26;
+  cursor: pointer;
+}
+
+#controls-hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: #b7a67e;
+  text-align: center;
+}
+
+/* On a 720p window the canvas fills the frame; the hint steps aside. */
+@media (max-height: 760px) {
+  #controls-hint {
+    display: none;
+  }
+}

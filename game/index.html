@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Inkbound Labyrinth — a lantern-cartographer maze</title>
+  <meta name="description" content="Chart five ink-dark labyrinths by lantern light. Your map fills as you walk; find the golden gate before the oil dies.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="labyrinth-canvas" width="1280" height="720" aria-label="The Inkbound Labyrinth game canvas"></canvas>
+    <p id="controls-hint">
+      WASD / arrow keys walk &middot; click a corridor to plant a route beacon &middot;
+      Space chalk &middot; T guiding thread &middot; P pause &middot; H help &middot; M mute
+    </p>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
